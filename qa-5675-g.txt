@@ -1,0 +1,1 @@
+QA #5675 checks a notification during a queue refresh.
